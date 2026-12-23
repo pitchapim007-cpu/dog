@@ -1,0 +1,6 @@
+{
+  "name": "ศูนย์ความรู้โรคพิษสุนัขบ้า",
+  "description": "เว็บไซต์ให้ความรู้ด้านสุขภาพและการป้องกันโรคพิษสุนัขบ้า อาการ วิธีปฐมพยาบาลฉุกเฉิน ตารางวัคซีน คำถามพบบ่อย และแบบทดสอบความเข้าใจ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
